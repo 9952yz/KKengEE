@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local/generated working files that should not be published.
+work/
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+
+# Keep the published package small and intentional.
+node_modules/
+dist/
+build/
